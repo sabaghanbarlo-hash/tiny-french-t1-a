@@ -1,0 +1,39 @@
+1
+00:00:21,369 --> 00:00:26,813
+Bonjour, Marinette ! Tu cherches des vêtements ?
+Hi, Marinette! Are you looking for clothes?
+
+2
+00:00:27,813 --> 00:00:33,497
+Oui. J'aime le pantalon bleu et le T-shirt blanc.
+Yes. I like the blue pants and the white T-shirt.
+
+3
+00:00:34,897 --> 00:00:38,685
+Essaie aussi cette chemise et cette jupe.
+Try on this shirt and this skirt too.
+
+4
+00:00:40,285 --> 00:00:46,233
+Merci ! J'aime cette robe, mais il me faut un pull.
+Thanks! I like this dress, but I need a sweater.
+
+5
+00:00:57,875 --> 00:01:02,383
+Il fait frais dehors ; prends ta veste ou ton manteau.
+It's cool outside; take your jacket or your coat.
+
+6
+00:01:03,383 --> 00:01:08,683
+Bonne idée. Ces chaussures sont confortables.
+Good idea. These shoes are comfortable.
+
+7
+00:01:10,983 --> 00:01:15,899
+Et ce sac ? Il va bien avec ta robe.
+And this bag? It goes well with your dress.
+
+8
+00:01:15,999 --> 00:01:21,635
+Oui, je prends le sac. Merci, Adrien !
+Yes, I'll take the bag. Thanks, Adrien!

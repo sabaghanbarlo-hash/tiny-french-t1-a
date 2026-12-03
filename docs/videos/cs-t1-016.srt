@@ -1,0 +1,39 @@
+1
+00:00:21,213 --> 00:00:24,929
+Excuse-moi, où est la boulangerie ?
+Excuse me, where is the bakery?
+
+2
+00:00:26,329 --> 00:00:29,805
+Elle est là, près de la place.
+It’s there, near the square.
+
+3
+00:00:31,205 --> 00:00:34,057
+On continue tout droit ?
+Do we keep going straight ahead?
+
+4
+00:00:35,057 --> 00:00:38,533
+Oui, puis tourne à gauche.
+Yes, then turn left.
+
+5
+00:00:50,575 --> 00:00:53,643
+Le café est à droite ?
+Is the café on the right?
+
+6
+00:00:55,043 --> 00:00:59,575
+Non, il est devant le musée, pas derrière.
+No, it’s in front of the museum, not behind it.
+
+7
+00:01:00,975 --> 00:01:03,803
+La gare est loin d’ici ?
+Is the station far from here?
+
+8
+00:01:03,903 --> 00:01:09,083
+Non, elle est près d’ici. Tourne à droite.
+No, it’s near here. Turn right.

@@ -1,0 +1,39 @@
+1
+00:00:22,593 --> 00:00:29,141
+Salut, Marinette ! Tu peux apporter les feuilles pour notre projet ?
+Hi, Marinette! Can you bring the papers for our project?
+
+2
+00:00:31,041 --> 00:00:36,653
+Oui, bien sûr. Je prépare aussi un gâteau.
+Yes, of course. I’m also making a cake.
+
+3
+00:00:38,253 --> 00:00:44,273
+Merci ! Je vais fabriquer une maquette et construire un petit pont.
+Thanks! I’m going to make a model and build a little bridge.
+
+4
+00:00:44,373 --> 00:00:50,249
+Super ! Tu peux m’envoyer une photo quand tu as fini ?
+Great! Can you send me a photo when you’re finished?
+
+5
+00:01:04,091 --> 00:01:09,535
+Oui. Je vais te donner les plans et t’offrir un café.
+Yes. I’ll give you the plans and offer you a coffee.
+
+6
+00:01:11,135 --> 00:01:17,899
+Merci ! Je reçois les plans maintenant, et je te rends ton livre demain.
+Thanks! I’m getting the plans now, and I’ll give your book back tomorrow.
+
+7
+00:01:17,999 --> 00:01:24,163
+D’accord. J’ai obtenu du carton à l’école pour la maquette.
+Okay. I got some cardboard at school for the model.
+
+8
+00:01:25,663 --> 00:01:31,179
+Parfait ! Je t’apporte le gâteau après le cours.
+Perfect! I’ll bring you the cake after class.
