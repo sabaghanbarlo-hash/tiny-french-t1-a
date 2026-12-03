@@ -1,0 +1,39 @@
+1
+00:00:20,853 --> 00:00:23,873
+Quel temps fait-il aujourd’hui ?
+What’s the weather like today?
+
+2
+00:00:24,873 --> 00:00:28,925
+Il y a du soleil, mais aussi du vent.
+It’s sunny, but also windy.
+
+3
+00:00:30,325 --> 00:00:34,305
+Au printemps, il y a souvent de la pluie.
+In spring, there is often rain.
+
+4
+00:00:34,405 --> 00:00:38,625
+Oui, et en hiver, il fait froid.
+Yes, and in winter, it’s cold.
+
+5
+00:00:50,267 --> 00:00:53,599
+En été, il fait chaud.
+In summer, it’s hot.
+
+6
+00:00:54,999 --> 00:00:59,339
+En automne, il y a parfois du brouillard.
+In autumn, there is sometimes fog.
+
+7
+00:01:00,739 --> 00:01:05,271
+Je préfère le soleil. Et toi ?
+I prefer the sun. And you?
+
+8
+00:01:06,771 --> 00:01:12,047
+Moi aussi ! Mais la pluie est bonne pour les fleurs.
+Me too! But rain is good for the flowers.

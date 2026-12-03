@@ -1,0 +1,39 @@
+1
+00:00:21,729 --> 00:00:26,765
+Salut, Marinette ! Je peux entrer ?
+Hi, Marinette! Can I come in?
+
+2
+00:00:27,765 --> 00:00:32,705
+Bien sûr ! La cuisine est près du salon.
+Of course! The kitchen is near the living room.
+
+3
+00:00:34,105 --> 00:00:37,221
+Et la chambre, elle est où ?
+And where is the bedroom?
+
+4
+00:00:37,321 --> 00:00:41,397
+Elle est là, avec un lit et une fenêtre.
+It's there, with a bed and a window.
+
+5
+00:00:53,439 --> 00:00:57,203
+La table et la chaise sont dans la cuisine ?
+Are the table and the chair in the kitchen?
+
+6
+00:00:58,203 --> 00:01:02,999
+Oui, et la porte de la salle de bains est ouverte.
+Yes, and the bathroom door is open.
+
+7
+00:01:03,999 --> 00:01:08,147
+Super ! Où est le coussin ?
+Great! Where is the cushion?
+
+8
+00:01:08,247 --> 00:01:10,907
+Il est sur le lit.
+It's on the bed.

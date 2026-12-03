@@ -1,0 +1,39 @@
+1
+00:00:20,901 --> 00:00:23,897
+Tu me montres ta famille ?
+Will you show me your family?
+
+2
+00:00:24,897 --> 00:00:30,173
+Oui, voici mes parents, mon grand-père et ma grand-mère.
+Yes, here are my parents, my grandfather, and my grandmother.
+
+3
+00:00:31,573 --> 00:00:34,881
+Cette fille, c’est ta sœur ?
+Is this girl your sister?
+
+4
+00:00:36,281 --> 00:00:41,221
+C’est ma demi-sœur, et ce garçon est mon demi-frère.
+She’s my half-sister, and this boy is my half-brother.
+
+5
+00:00:53,263 --> 00:00:57,075
+Et ce garçon, c’est ton demi-frère ?
+And this boy, is he your half-brother?
+
+6
+00:00:58,075 --> 00:01:01,671
+Oui, nous avons le même père.
+Yes, we have the same father.
+
+7
+00:01:03,071 --> 00:01:06,931
+Le mari de ta mère, c’est ton beau-père ?
+Is your mother’s husband your stepfather?
+
+8
+00:01:07,031 --> 00:01:12,139
+Oui. La femme de mon père est ma belle-mère.
+Yes. My father’s wife is my stepmother.

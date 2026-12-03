@@ -1,0 +1,39 @@
+1
+00:00:21,441 --> 00:00:26,501
+Salut Marinette, qu’est-ce que tu aimes faire pendant ton temps libre ?
+Hi Marinette, what do you like to do in your free time?
+
+2
+00:00:27,901 --> 00:00:31,665
+J’aime lire et écouter de la musique.
+I like to read and listen to music.
+
+3
+00:00:32,665 --> 00:00:37,317
+Moi, j’aime jouer au tennis et regarder des films.
+I like to play tennis and watch movies.
+
+4
+00:00:37,417 --> 00:00:40,317
+Tu aimes aussi danser ?
+Do you like to dance too?
+
+5
+00:00:51,959 --> 00:00:57,403
+Oui, un peu. Et toi, tu aimes dessiner ?
+Yes, a little. And you, do you like to draw?
+
+6
+00:00:58,403 --> 00:01:04,807
+Oui ! J’aime dessiner, me promener au parc et bricoler.
+Yes! I like to draw, go for a walk in the park, and do DIY projects.
+
+7
+00:01:04,907 --> 00:01:10,639
+Super ! On peut se promener, puis jouer au parc.
+Great! We can go for a walk, then play in the park.
+
+8
+00:01:12,139 --> 00:01:17,175
+Avec plaisir ! J’aime le sport aussi.
+With pleasure! I like sports too.
