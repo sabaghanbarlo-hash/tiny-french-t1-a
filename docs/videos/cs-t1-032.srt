@@ -1,0 +1,39 @@
+1
+00:00:21,705 --> 00:00:27,461
+Salut, Marinette. Tu as une idée pour le projet ?
+Hi, Marinette. Do you have an idea for the project?
+
+2
+00:00:28,461 --> 00:00:33,593
+Oui. Je pense que le jardin est joli.
+Yes. I think the garden is pretty.
+
+3
+00:00:34,993 --> 00:00:38,013
+Je crois que tu as raison.
+I believe you are right.
+
+4
+00:00:39,613 --> 00:00:44,769
+Merci ! Et toi, quel est ton avis ?
+Thanks! And you, what’s your opinion?
+
+5
+00:00:56,411 --> 00:01:00,943
+Je trouve que le plan est bon, mais je ne comprends pas tout.
+I think the plan is good, but I don’t understand everything.
+
+6
+00:01:01,943 --> 00:01:07,483
+D’accord. Cette partie est peut-être un peu difficile.
+Okay. This part may be a little difficult.
+
+7
+00:01:08,883 --> 00:01:13,175
+C’est vrai. Le dessin est faux ?
+That’s true. Is the drawing wrong?
+
+8
+00:01:14,675 --> 00:01:17,887
+Non, il est correct !
+No, it’s correct!

@@ -1,0 +1,39 @@
+1
+00:00:21,825 --> 00:00:27,413
+Salut, Marinette ! On s'entraîne à se saluer ?
+Hi, Marinette! Shall we practice greeting each other?
+
+2
+00:00:28,413 --> 00:00:36,449
+Oui ! Bonsoir, monsieur. Enchantée ! Bienvenue !
+Yes! Good evening, sir. Pleased to meet you! Welcome!
+
+3
+00:00:37,849 --> 00:00:44,565
+Enchanté, madame. Je m'excuse, je suis en retard.
+Pleased to meet you, ma’am. I apologize; I’m late.
+
+4
+00:00:45,565 --> 00:00:49,257
+Ce n'est pas une excuse, monsieur !
+That’s no excuse, sir!
+
+5
+00:01:01,299 --> 00:01:05,975
+Allô, madame ? Vous allez bien ?
+Hello, ma’am? Are you doing well?
+
+6
+00:01:07,375 --> 00:01:11,811
+Très bien, monsieur. Et vous ?
+Very well, sir. And you?
+
+7
+00:01:12,811 --> 00:01:17,655
+Très bien ! Au revoir, madame !
+Very well! Goodbye, ma’am!
+
+8
+00:01:19,055 --> 00:01:22,123
+Au revoir, monsieur !
+Goodbye, sir!

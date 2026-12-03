@@ -1,0 +1,39 @@
+1
+00:00:20,613 --> 00:00:24,497
+Ce café est facile à trouver, non ?
+This café is easy to find, isn't it?
+
+2
+00:00:25,497 --> 00:00:28,877
+Oui, et le menu est simple.
+Yes, and the menu is simple.
+
+3
+00:00:29,877 --> 00:00:33,353
+C'est l'ancien café de mon père.
+It's my father's former café.
+
+4
+00:00:36,453 --> 00:00:40,145
+La soupe est fraîche et l'eau est fraîche.
+The soup is fresh, and the water is cool.
+
+5
+00:00:52,287 --> 00:00:56,507
+La rue est large, mais le café est bruyant.
+The street is wide, but the café is noisy.
+
+6
+00:00:57,907 --> 00:01:01,887
+Prenons une table dans un coin sombre.
+Let's take a table in a dark corner.
+
+7
+00:01:01,987 --> 00:01:06,831
+Bonne idée. Cette carte est pratique.
+Good idea. This map is convenient.
+
+8
+00:01:07,831 --> 00:01:12,411
+C'est normal : le plan du quartier est compliqué.
+That's normal; the neighborhood map is complicated.
