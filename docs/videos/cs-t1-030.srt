@@ -1,0 +1,39 @@
+1
+00:00:22,185 --> 00:00:25,805
+Pour le pique-nique, j’ai peu de pain.
+For the picnic, I don’t have much bread.
+
+2
+00:00:27,205 --> 00:00:32,337
+Pas de souci, j’ai assez de fromage et quelques tomates.
+No problem, I have enough cheese and a few tomatoes.
+
+3
+00:00:34,537 --> 00:00:37,677
+Tu as plusieurs bouteilles d’eau ?
+Do you have several bottles of water?
+
+4
+00:00:38,677 --> 00:00:43,977
+Oui, une bouteille pour chacun, et une boîte de biscuits.
+Yes, one bottle for each person, and a box of cookies.
+
+5
+00:00:57,819 --> 00:01:02,375
+Super ! Mais il y a trop de jus ?
+Great! But is there too much juice?
+
+6
+00:01:03,775 --> 00:01:07,323
+Non, prends une tranche de gâteau.
+No, have a slice of cake.
+
+7
+00:01:08,923 --> 00:01:13,095
+Merci ! On partage tout ?
+Thanks! Are we sharing everything?
+
+8
+00:01:14,095 --> 00:01:18,411
+Oui, chaque ami peut choisir quelque chose.
+Yes, each friend can choose something.

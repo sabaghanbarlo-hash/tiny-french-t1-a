@@ -1,0 +1,39 @@
+1
+00:00:20,925 --> 00:00:23,921
+Tu connais l'heure du rendez-vous ?
+Do you know the time of the appointment?
+
+2
+00:00:24,921 --> 00:00:30,029
+Oui, à six heures. On se voit bientôt ?
+Yes, at six. Will we see each other soon?
+
+3
+00:00:31,029 --> 00:00:34,817
+Je me lève tôt, mais je rentre tard.
+I get up early, but I come home late.
+
+4
+00:00:36,217 --> 00:00:42,213
+Moi aussi. J'étudie le français pendant une heure chaque soir.
+Me too. I study French for an hour every evening.
+
+5
+00:00:53,855 --> 00:00:59,131
+J'ai visité Lyon récemment. C'était très joli.
+I visited Lyon recently. It was very beautiful.
+
+6
+00:01:00,531 --> 00:01:04,439
+Le mois prochain, on peut y retourner.
+Next month, we can go back there.
+
+7
+00:01:04,539 --> 00:01:08,807
+Cette année, je veux aussi voir Paris la nuit.
+This year, I also want to see Paris at night.
+
+8
+00:01:09,807 --> 00:01:15,155
+Bonne idée ! Appelle-moi aussitôt que tu arrives.
+Great idea! Call me as soon as you arrive.

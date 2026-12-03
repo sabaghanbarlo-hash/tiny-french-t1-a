@@ -1,0 +1,39 @@
+1
+00:00:21,057 --> 00:00:26,717
+Bonjour, Marinette ! Tu vas à la gare en bus ?
+Hi, Marinette! Are you going to the train station by bus?
+
+2
+00:00:27,717 --> 00:00:32,705
+Oui, puis je prends le train. Et toi ?
+Yes, then I’m taking the train. And you?
+
+3
+00:00:35,005 --> 00:00:39,537
+Je vais en métro. Tu as ton billet ?
+I’m going by subway. Do you have your ticket?
+
+4
+00:00:39,637 --> 00:00:44,793
+Oui. Après, on peut louer un vélo.
+Yes. After that, we can rent a bicycle.
+
+5
+00:00:56,935 --> 00:01:02,595
+Bonne idée ! Pour aller sur l’île, on prend un bateau.
+Good idea! To go to the island, we’ll take a boat.
+
+6
+00:01:03,595 --> 00:01:08,751
+D’accord. Je peux aussi prendre un taxi.
+Okay. I can also take a taxi.
+
+7
+00:01:10,151 --> 00:01:13,603
+Et demain, tu viens en avion ?
+And tomorrow, are you coming by plane?
+
+8
+00:01:15,003 --> 00:01:18,407
+Non, je viens en scooter !
+No, I’m coming by scooter!
