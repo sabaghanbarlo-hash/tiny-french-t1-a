@@ -1,0 +1,39 @@
+1
+00:00:21,609 --> 00:00:24,605
+Tu veux acheter ce livre ?
+Do you want to buy this book?
+
+2
+00:00:25,605 --> 00:00:29,969
+Oui. Combien coûte ce livre ?
+Yes. How much does this book cost?
+
+3
+00:00:30,969 --> 00:00:33,941
+Le prix est de dix euros.
+The price is ten euros.
+
+4
+00:00:35,341 --> 00:00:42,609
+C'est un peu cher. J'ai de l'argent. Je peux payer par carte ?
+It's a little expensive. I have money. Can I pay by card?
+
+5
+00:00:54,751 --> 00:00:58,875
+Oui, le paiement par carte est possible.
+Yes, payment by card is possible.
+
+6
+00:01:00,275 --> 00:01:05,599
+Alors, je paie par carte. Et ce stylo ?
+Then, I'll pay by card. And this pen?
+
+7
+00:01:06,999 --> 00:01:09,707
+Il coûte un euro.
+It costs one euro.
+
+8
+00:01:11,307 --> 00:01:16,151
+Parfait, je prends les deux. Merci !
+Perfect, I'll take both. Thanks!

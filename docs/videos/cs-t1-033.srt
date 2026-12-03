@@ -1,0 +1,39 @@
+1
+00:00:21,369 --> 00:00:26,621
+Bonjour, Marinette ! Le trajet est long.
+Hello, Marinette! The trip is long.
+
+2
+00:00:27,621 --> 00:00:32,057
+Oui, mais le bus est rapide, pas lent.
+Yes, but the bus is fast, not slow.
+
+3
+00:00:33,457 --> 00:00:37,677
+La rue est propre, mais le trottoir est sale.
+The street is clean, but the sidewalk is dirty.
+
+4
+00:00:37,777 --> 00:00:43,125
+Le café est ouvert ? La porte est ouverte.
+Is the café open? The door is open.
+
+5
+00:00:54,767 --> 00:00:59,683
+Oui. Cette file est courte, heureusement !
+Yes. This line is short, thankfully!
+
+6
+00:01:01,083 --> 00:01:05,375
+La salle est pleine, mais la rue est vide.
+The room is full, but the street is empty.
+
+7
+00:01:06,775 --> 00:01:10,107
+Le magasin est fermé maintenant ?
+Is the shop closed now?
+
+8
+00:01:11,107 --> 00:01:13,983
+Oui, désolée.
+Yes, sorry.

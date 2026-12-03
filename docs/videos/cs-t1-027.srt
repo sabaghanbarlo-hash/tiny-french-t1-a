@@ -1,0 +1,39 @@
+1
+00:00:21,177 --> 00:00:26,429
+Salut, Marinette ! Tu arrives au café ?
+Hi, Marinette! Are you arriving at the café?
+
+2
+00:00:27,429 --> 00:00:32,633
+Oui, j'arrive. Je marche dans la rue.
+Yes, I’m on my way. I’m walking down the street.
+
+3
+00:00:33,633 --> 00:00:39,725
+Super. Nous entrons ici, puis nous montons à l'étage.
+Great. We’re going in here, then we’re going upstairs.
+
+4
+00:00:39,825 --> 00:00:46,229
+D'accord. Après, nous sortons et nous avançons vers le parc.
+Okay. Afterward, we’re going out and moving toward the park.
+
+5
+00:00:58,371 --> 00:01:03,767
+Attention, un vélo arrive ! Ne recule pas.
+Careful, a bicycle is coming! Don’t move backward.
+
+6
+00:01:04,767 --> 00:01:11,795
+Oh ! Je descends vite. Après, je rentre chez moi.
+Oh! I’m going down quickly. Afterward, I’m going home.
+
+7
+00:01:13,195 --> 00:01:18,111
+Très bien. Moi, je pars maintenant.
+Very good. I’m leaving now.
+
+8
+00:01:19,611 --> 00:01:22,703
+À demain, Adrien !
+See you tomorrow, Adrien!
