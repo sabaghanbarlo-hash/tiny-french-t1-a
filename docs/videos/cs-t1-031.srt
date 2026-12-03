@@ -1,0 +1,39 @@
+1
+00:00:21,417 --> 00:00:27,173
+Salut, Marinette ! Je suis heureux de te voir.
+Hi, Marinette! I’m happy to see you.
+
+2
+00:00:28,673 --> 00:00:35,389
+Salut, Adrien ! Moi, je suis contente, mais fatiguée.
+Hi, Adrien! I’m happy, but tired.
+
+3
+00:00:36,789 --> 00:00:41,849
+Tu as l’air inquiète. Tu as peur du contrôle ?
+You seem worried. Are you afraid of the test?
+
+4
+00:00:42,849 --> 00:00:47,021
+Oui, je suis inquiète et un peu stressée.
+Yes, I’m worried and a little stressed.
+
+5
+00:00:59,063 --> 00:01:05,227
+Je comprends. Moi, je suis stressé, mais pas triste.
+I understand. I’m stressed, but not sad.
+
+6
+00:01:06,627 --> 00:01:10,415
+Tu es en colère à cause du contrôle ?
+Are you angry about the test?
+
+7
+00:01:11,815 --> 00:01:17,139
+Non, j’aime réviser, mais je déteste attendre les résultats.
+No, I like studying, but I hate waiting for the results.
+
+8
+00:01:18,139 --> 00:01:25,887
+Alors, respire ! Je suis contente pour toi. Ça va aller.
+Then take a breath! I’m happy for you. It’ll be okay.

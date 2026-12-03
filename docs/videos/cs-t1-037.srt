@@ -1,0 +1,39 @@
+1
+00:00:22,329 --> 00:00:28,541
+Salut, Marinette ! En fait, le café est fermé.
+Hi, Marinette! Actually, the café is closed.
+
+2
+00:00:29,941 --> 00:00:34,353
+Ah bon ? Euh, on fait quoi ?
+Oh really? Um, what should we do?
+
+3
+00:00:35,353 --> 00:00:39,501
+Ben, on peut prendre le bus, du coup.
+Well, in that case, we can take the bus.
+
+4
+00:00:40,501 --> 00:00:45,537
+D'accord. Sinon, on va au parc ?
+Okay. Alternatively, shall we go to the park?
+
+5
+00:00:57,579 --> 00:01:03,023
+Voilà, bonne idée ! Le parc est près d'ici.
+Exactly, good idea! The park is nearby.
+
+6
+00:01:04,023 --> 00:01:10,595
+D'ailleurs, tu as vu le nouveau café ? C'est genre juste à côté.
+By the way, have you seen the new café? It's, like, right next door.
+
+7
+00:01:11,995 --> 00:01:17,463
+Enfin, je préfère le parc. Il fait beau.
+Well, I prefer the park. The weather is nice.
+
+8
+00:01:18,863 --> 00:01:21,883
+Bref, allons-y !
+Anyway, let's go!

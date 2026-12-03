@@ -1,0 +1,39 @@
+1
+00:00:21,657 --> 00:00:30,101
+Bonjour, Marinette ! Aujourd’hui, c’est samedi 13. Tu es libre lundi ?
+Hi, Marinette! Today is Saturday the 13th. Are you free Monday?
+
+2
+00:00:31,601 --> 00:00:40,141
+Bonjour, Adrien. Oui ! Le mardi, j’ai cours ; le mercredi aussi.
+Hi, Adrien. Yes! I have class on Tuesdays; on Wednesdays too.
+
+3
+00:00:41,541 --> 00:00:44,849
+Et le jeudi, tu es libre ?
+And are you free on Thursdays?
+
+4
+00:00:46,249 --> 00:00:49,917
+Non, je travaille le vendredi.
+No, I work on Fridays.
+
+5
+00:01:01,959 --> 00:01:08,123
+Alors, on se voit lundi 15 ? Après-demain, c’est lundi.
+So, shall we see each other Monday the 15th? The day after tomorrow is Monday.
+
+6
+00:01:09,123 --> 00:01:15,095
+Oui ! Le lendemain, mardi 16, j’ai cours.
+Yes! The following day, Tuesday the 16th, I have class.
+
+7
+00:01:16,095 --> 00:01:22,187
+D’accord. On prépare tout la veille, dimanche 14 ?
+Okay. Shall we prepare everything the day before, Sunday the 14th?
+
+8
+00:01:23,687 --> 00:01:29,395
+Avec plaisir ! Le samedi, je fais du vélo.
+Gladly! On Saturdays, I ride my bike.

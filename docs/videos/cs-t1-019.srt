@@ -1,0 +1,39 @@
+1
+00:00:23,765 --> 00:00:29,545
+Bonjour, Marinette. Tu veux du café ou du thé ?
+Hi, Marinette. Would you like coffee or tea?
+
+2
+00:00:31,145 --> 00:00:37,213
+Un thé, s’il te plaît. Et un bol de soupe, merci.
+A tea, please. And a bowl of soup, thanks.
+
+3
+00:00:38,213 --> 00:00:42,841
+Bien sûr. Tu déjeunes avec moi ?
+Of course. Are you having lunch with me?
+
+4
+00:00:43,841 --> 00:00:49,333
+Oui, avec plaisir. Le repas est prêt ?
+Yes, gladly. Is the meal ready?
+
+5
+00:01:03,675 --> 00:01:09,047
+Presque ! Il y a du jus, de la bière et du vin.
+Almost! There’s juice, beer, and wine.
+
+6
+00:01:10,647 --> 00:01:16,355
+Je prends du jus, merci. Pas de bière ni de vin.
+I’ll have juice, thanks. No beer or wine.
+
+7
+00:01:17,355 --> 00:01:24,575
+D’accord. Voici une assiette. Le repas sera délicieux !
+Okay. Here’s a plate. The meal will be delicious!
+
+8
+00:01:24,675 --> 00:01:30,095
+Merci ! Après, je prendrai un café.
+Thanks! Afterward, I’ll have a coffee.
